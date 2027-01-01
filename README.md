@@ -1,4 +1,15 @@
-# college
+# SBCE Visitor Log
+
+Flutter application for the SBCE visitor log interface. The entry point is `lib/main.dart`, which opens the visitor menu.
+
+## Run locally
+
+With Flutter installed and a device or emulator available:
+
+```bash
+flutter pub get
+flutter run
+```
 
 A new Flutter project.
 
